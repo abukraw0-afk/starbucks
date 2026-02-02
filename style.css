@@ -1,0 +1,323 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+body {
+    background: #000;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    padding: 48px 130px;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    color: white;
+    font-size: 20px;
+    color: #D9D9D9;
+}
+
+h1 {
+    color: white;
+    max-width: 400px;
+    font-size: 60px;
+}
+
+span {
+    color: #237249;
+}
+
+.showcase {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 130px;
+    gap: 50px;
+    padding-top: 50px;
+}
+
+.showcase-right {
+    padding-bottom: 150px;
+}
+
+.desc {
+    color: #D9D9D9;
+    max-width: 370px;
+    padding: 54px 0;
+    line-height: 163%;
+    letter-spacing: -2%;
+}
+
+.btns {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.btn1 {
+    padding: 20px 38px;
+    background: #237249;
+    border: none;
+    color: white;
+    border-radius: 82px;
+    font-size: 24px;
+}
+
+.btn2 {
+    padding: 20px 38px;
+    background: #237249;
+    border: none;
+    color: white;
+    border-radius: 82px;
+    font-size: 24px;
+}
+
+.btn1:hover,
+.btn2:hover {
+    background: #121517;
+    transform: scale(1.2);
+    border-top: 1px solid white;
+    transition: 0.3s ease-in-out;
+
+}
+
+.showcase-left img {
+    padding: 54px 0;
+}
+
+.p1 {
+    color: white;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 163%;
+}
+
+.secti {
+    display: flex;
+}
+
+.sec1 {
+    padding: 100px 130px;
+}
+
+.sec2 {
+    padding: 110px 10px;
+}
+
+.sec2 img {
+    padding: 10px 0;
+}
+
+.mmiddle-photo {
+    margin: 50px 280px;
+}
+
+.part-3 {
+    display: flex;
+    align-items: center;
+    gap: 72px;
+    padding: 53px 130px;
+
+}
+
+.part-3 p {
+    max-width: 440px;
+    color: white;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 163%;
+    letter-spacing: -2%;
+}
+
+.part-3 span {
+    color: #237249;
+}
+
+.part-3 h1 {
+    font-weight: 800;
+    font-size: 80px;
+    line-height: 109.00000000000001%;
+    letter-spacing: -3%;
+}
+
+.part-4 {
+    display: flex;
+    align-items: center;
+    gap: 54px;
+}
+
+.part-card {
+    color: white;
+    text-align: center;
+}
+
+.part-card .fast {
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 163%;
+    letter-spacing: -2%;
+}
+
+.part-card .descriptin {
+    font-weight: 400;
+    font-size: 20.13px;
+    line-height: 163%;
+    letter-spacing: -2%;
+    color: #D9D9D9;
+    padding: 10px;
+}
+
+.titles {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    text-align: center;
+    padding: 10px 90px;
+}
+
+.titles p {
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 163%;
+    letter-spacing: -2%;
+}
+
+.titles span {
+    font-weight: 400;
+    font-size: 20.13px;
+    line-height: 163%;
+    letter-spacing: -2%;
+}
+
+.part-4 button {
+    background: #237249;
+    font-size: 17px;
+    padding: 14px 42px;
+    border-radius: 58px;
+    border: none;
+    color: white;
+}
+
+.sect-div p {
+    color: white;
+}
+
+.ps {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 163%;
+    letter-spacing: -2%;
+
+}
+
+.asus {
+    font-weight: 800;
+    font-size: 80px;
+    line-height: 109.00000000000001%;
+    letter-spacing: -3%;
+
+}
+
+.sect-div {
+    display: flex;
+    gap: 72px;
+    padding: 107px;
+    justify-content: center;
+}
+
+.sect-class {
+    text-align: center;
+}
+
+.sec-fo {
+    display: flex;
+    gap: 402px;
+    padding: 53px 100px;
+}
+
+.fo p {
+    color: white;
+}
+
+.abd {
+    font-weight: 800;
+    font-size: 80px;
+    line-height: 109.00000000000001%;
+    letter-spacing: -3%;
+
+}
+
+.abd1 {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 163%;
+    letter-spacing: -2%;
+}
+
+footer {
+    background-color: #000;
+    color: white;
+}
+
+.az1 {
+    padding: 53px 100px;
+}
+
+.ul1 img {
+    padding: 35px 150px;
+}
+
+.abduvorisgey {
+    display: flex;
+    padding: 25px 0;
+}
+
+.abduvorisgey p {
+    gap: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.abduma {
+    display: flex;
+}
+
+.abduma {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.az1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 82px;
+}
+
+.footer-cards {
+    display: flex;
+    align-items: center;
+    gap: 85px;
+    justify-content: center;
+    padding-bottom: 65px;
+}
+
+.footer-card p {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: -1%;
+}
+
+.footer-card {
+    gap: 15px;
+}
